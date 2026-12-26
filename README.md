@@ -149,6 +149,27 @@ The catalog runs on WooCommerce with variation swatches, so shoppers pick option
 </details>
 
 <details>
+<summary><b>Checkout Drill</b> · Payment failure tester for online shops</summary>
+
+<br/>
+
+A fake payment gateway that fails on purpose, and a report that shows which failures a shop handles wrongly.
+
+| Dimension | Details |
+|:--|:--|
+| **Stack** | NestJS · Next.js 16 · React 19 · TypeScript · PostgreSQL (PGlite) · Vitest |
+| **Scale** | Four failure drills, two demo shops, and 92 automated tests |
+| **Result** | The naive shop fails all four drills. The safe shop passes all four. |
+| **Reliability** | Idempotency keys and database constraints stop a second charge or a second stock change |
+| **Security** | Webhooks carry an HMAC-SHA256 signature over the raw body |
+| **Report** | [![Checkout Drill](https://img.shields.io/badge/Report-Checkout%20Drill-4F46E5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://moon-drakon.github.io/checkout-drill/) |
+| **Repository** | [![Checkout Drill](https://img.shields.io/badge/GitHub-Checkout%20Drill-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/checkout-drill) |
+
+CI starts the real servers on each push, runs the drills, and publishes the result.
+
+</details>
+
+<details>
 <summary><b>TestTrim</b> · Test-suite minimizer in Java</summary>
 
 <br/>
