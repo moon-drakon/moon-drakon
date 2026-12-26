@@ -234,7 +234,7 @@ Requests and assignments move through defined states, from pending to fulfilled 
 
 ### Web Developer (Freelance) · Client projects
 
-`Since 2026`
+`Since March 2023`
 
 I build and ship websites for businesses, from WordPress stores to custom Next.js platforms.
 
