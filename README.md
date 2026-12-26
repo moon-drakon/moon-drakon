@@ -149,6 +149,64 @@ The catalog runs on WooCommerce with variation swatches, so shoppers pick option
 </details>
 
 <details>
+<summary><b>TestTrim</b> · Test-suite minimizer in Java</summary>
+
+<br/>
+
+A desktop and command-line tool that finds the smallest set of tests for a coverage target.
+
+| Dimension | Details |
+|:--|:--|
+| **Stack** | Java 21 · Swing · Maven · JUnit · JaCoCo |
+| **Scale** | 115 unit tests and 19 integration tests. Exact search handles up to 18 tests and 60 requirements. |
+| **Result** | Reduced a sample suite from 16 tests to 10 and kept all 80 baseline lines covered |
+| **Finding** | The reduced suite missed a planted defect that the full suite found. Line coverage alone does not protect fault detection. |
+| **Role** | Led the core algorithms in a team of three |
+| **Repository** | [![TestTrim](https://img.shields.io/badge/GitHub-TestTrim-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/testtrim-cse173) |
+
+The tool compares a greedy method with an exact minimum. An independent verifier checks each answer, and the reduced suite runs again on real JUnit tests.
+
+</details>
+
+<details>
+<summary><b>AC Commit</b> · Browser extension for competitive programmers</summary>
+
+<br/>
+
+A Chrome and Edge extension that turns each accepted Codeforces, LeetCode, or CodeChef solution into a dated GitHub commit.
+
+| Dimension | Details |
+|:--|:--|
+| **Stack** | JavaScript · Chrome extension APIs · GitHub Git Data API |
+| **Scale** | Three judges, 25 automated tests, and no dependencies to install |
+| **Security** | No server. The GitHub token stays in local storage and goes only to `api.github.com`. |
+| **Reliability** | Compares Git blob IDs to skip code that is already stored. Never force-pushes, and rebuilds the commit when the branch has moved. |
+| **Repository** | [![AC Commit](https://img.shields.io/badge/GitHub-AC%20Commit-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/ac-commit) |
+
+Each commit updates the solution file and the problem table together.
+
+</details>
+
+<details>
+<summary><b>Contribution Skyline</b> · GitHub contributions as a 3D city</summary>
+
+<br/>
+
+A site that folds a year of GitHub contributions into an interactive 3D skyline.
+
+| Dimension | Details |
+|:--|:--|
+| **Stack** | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Canvas 2D |
+| **Delivery** | GitHub Actions fetches the data, builds a static site, and deploys it every day. If an API call fails, the last good version stays live. |
+| **Reuse** | Published as a template, so others can deploy their own copy without code changes |
+| **Live site** | [![Contribution Skyline](https://img.shields.io/badge/Live-Contribution%20Skyline-4F46E5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://moon-drakon.github.io/contribution-skyline/) |
+| **Repository** | [![Contribution Skyline](https://img.shields.io/badge/GitHub-Contribution%20Skyline-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/contribution-skyline) |
+
+The skyline is drawn on a 2D canvas with its own 3D projection, without a 3D library.
+
+</details>
+
+<details>
 <summary><b>Mooky Universe</b> · Real-time birthday web app (live)</summary>
 
 <br/>
@@ -317,38 +375,6 @@ I build and document software in public. I focus on clean code, security, and re
 | **Large Java codebase** | Wealthora has 2.3 MB+ of Java across 10 layered packages, with CI on GitHub Actions |
 | **Systems programming in C** | Full emergency blood-donation flow (matching, assignment, two-step verification, reports) on binary file storage |
 | **Academic delivery** | Final projects for CSE 115 and CSE 215 at North South University, each with architecture and verification docs |
-
-</div>
-
----
-
-<h2 align="center">Certifications</h2>
-
-<div align="center">
-
-<h3>AWS</h3>
-
-<p>
-  <a href="YOUR_AWS_CREDENTIAL_URL"><img src="https://img.shields.io/badge/AWS-YOUR_AWS_CERTIFICATION-7C3AED?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjggMTBjMCAuMyAwIC41IC4xIC43IC4xIC4yIC4xIC40IC4zIC42IDAgLjEgLjEgLjEgLjEgLjIgMCAuMSAwIC4yLS4yIC4ybC0uNSAuM2EuNCAuNCAwIDAgMS0uMiAuMWMtLjEgMC0uMiAwLS4yLS4xYTIuNSAyLjUgMCAwIDEtLjMtLjQgNi4yIDYuMiAwIDAgMS0uMi0uNWMtLjYgLjctMS40IDEuMS0yLjMgMS4xLS43IDAtMS4yLS4yLTEuNi0uNi0uNC0uNC0uNi0uOS0uNi0xLjUgMC0uNyAuMi0xLjIgLjctMS42IC41LS40IDEuMS0uNiAyLS42IC4zIDAgLjYgMCAuOCAuMSAuMyAwIC42IC4xIC45IC4ydi0uNmMwLS42LS4xLTEtLjQtMS4zLS4zLS4yLS43LS40LTEuMy0uNC0uMyAwLS42IDAtLjkgLjEtLjMgLjEtLjYgLjItLjkgLjNhMi4zIDIuMyAwIDAgMS0uMyAuMSAuNSAuNSAwIDAgMS0uMSAwYy0uMSAwLS4yLS4xLS4yLS4ydi0uNGMwLS4xIDAtLjIgLjEtLjNhLjYgLjYgMCAwIDEgLjItLjJjLjMtLjEgLjYtLjMgMS0uNGE0LjggNC44IDAgMCAxIDEuMi0uMmMuOSAwIDEuNiAuMiAyLjEgLjYgLjQgLjQgLjcgMS4xIC43IDJ2Mi42em0tMy4yIDEuMmMuMyAwIC41IDAgLjgtLjEgLjMtLjEgLjUtLjMgLjgtLjUgLjEtLjIgLjItLjMgLjMtLjUgMC0uMiAuMS0uNCAuMS0uN3YtLjNhNi43IDYuNyAwIDAgMC0uNy0uMSA2IDYgMCAwIDAtLjggMGMtLjUgMC0uOSAuMS0xLjIgLjMtLjMgLjItLjQgLjUtLjQgLjkgMCAuNCAuMSAuNyAuMyAuOCAuMiAuMiAuNSAuMyAuOCAuM3ptNi40IC45Yy0uMSAwLS4yIDAtLjMtLjEtLjEgMC0uMS0uMi0uMi0uM0w3LjYgNS41YTEuNCAxLjQgMCAwIDEtLjEtLjNjMC0uMSAuMS0uMiAuMi0uMmguOGMuMiAwIC4zIDAgLjMgLjEgLjEgMCAuMSAuMiAuMiAuM2wxLjMgNS4zIDEuMi01LjNjMC0uMiAuMS0uMyAuMi0uM2EuNSAuNSAwIDAgMSAuMy0uMWguNmMuMiAwIC4zIDAgLjMgLjEgLjEgMCAuMSAuMiAuMiAuM2wxLjMgNS4zIDEuNC01LjNjMC0uMiAuMS0uMyAuMi0uM2EuNSAuNSAwIDAgMSAuMy0uMWguN2MuMSAwIC4yIC4xIC4yIC4yIDAgMCAwIC4xIDAgLjFhMS4xIDEuMSAwIDAgMS0uMSAuMmwtMS45IDYuMmMwIC4yLS4xIC4zLS4yIC4zYS41IC41IDAgMCAxLS4zIC4xaC0uN2MtLjIgMC0uMyAwLS4zLS4xLS4xLS4xLS4xLS4yLS4xLS4zbC0xLjItNS4xLTEuMiA1LjFjMCAuMi0uMSAuMy0uMSAuMy0uMSAuMS0uMiAuMS0uMyAuMXptMTAuMyAuMmMtLjQgMC0uOCAwLTEuMi0uMS0uNC0uMS0uNy0uMi0uOS0uMy0uMS0uMS0uMi0uMi0uMi0uMmEuNiAuNiAwIDAgMSAwLS4ydi0uNGMwLS4yIC4xLS4yIC4yLS4yIDAgMCAuMSAwIC4xIDAgMCAwIC4xIDAgLjIgLjEgLjMgLjEgLjYgLjIgLjkgLjMgLjMgLjEgLjYgLjEgLjkgLjEgLjUgMCAuOS0uMSAxLjItLjNhLjkgLjkgMCAwIDAgLjQtLjggLjggLjggMCAwIDAtLjItLjZjLS4xLS4yLS40LS4zLS44LS40bC0xLjItLjRjLS42LS4yLTEtLjUtMS4zLS44YTEuOSAxLjkgMCAwIDEtLjQtMS4yYzAtLjMgLjEtLjYgLjItLjkgLjEtLjMgLjMtLjUgLjYtLjcgLjItLjIgLjUtLjMgLjgtLjQgLjMtLjEgLjctLjEgMS0uMSAuMiAwIC40IDAgLjUgMCAuMiAwIC4zIC4xIC41IC4xIC4yIDAgLjMgLjEgLjUgLjEgLjEgMCAuMyAuMSAuMyAuMWEuNyAuNyAwIDAgMSAuMiAuMiAuNCAuNCAwIDAgMSAuMSAuM3YuNGMwIC4yLS4xIC4zLS4yIC4zYS44IC44IDAgMCAxLS4zLS4xIDMuNyAzLjcgMCAwIDAtMS41LS4zYy0uNSAwLS44IC4xLTEuMSAuMi0uMiAuMi0uNCAuNC0uNCAuNyAwIC4yIC4xIC40IC4yIC42IC4yIC4yIC41IC4zIC45IC40bDEuMSAuNGMuNiAuMiAxIC40IDEuMiAuOCAuMiAuMyAuNCAuNyAuNCAxLjEgMCAuMy0uMSAuNy0uMiAuOS0uMSAuMy0uMyAuNS0uNiAuNy0uMiAuMi0uNSAuMy0uOSAuNC0uNCAuMS0uNyAuMi0xLjEgLjJ6TTIxLjcgMTYuMmMtMi42IDEuOS02LjQgMy05LjcgMy00LjYgMC04LjctMS43LTExLjktNC41LS4yLS4yIDAtLjUgLjMtLjQgMy40IDIgNy42IDMuMiAxMS45IDMuMiAyLjkgMCA2LjEtLjYgOS4xLTEuOSAuNC0uMiAuOCAuMyAuNCAuNnpNMjIuOCAxNWMtLjMtLjQtMi4yLS4yLTMuMS0uMS0uMyAwLS4zLS4yLS4xLS40IDEuNS0xLjEgNC0uOCA0LjMtLjQgLjMgLjQtLjEgMi44LTEuNSA0LS4yIC4yLS40IC4xLS4zLS4yIC4zLS44IDEtMi42IC43LTN6Ii8%2BPC9zdmc%2B&labelColor=1E1B4B" alt="AWS certification"/></a>
-</p>
-
-<h3>Oracle</h3>
-
-<p>
-  <a href="YOUR_ORACLE_CREDENTIAL_URL"><img src="https://img.shields.io/badge/Oracle-YOUR_ORACLE_CERTIFICATION-6366F1?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk9yYWNsZTwvdGl0bGU%2BPHBhdGggZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4=&labelColor=1E1B4B" alt="Oracle certification"/></a>
-</p>
-
-<h3>NPTEL</h3>
-
-<p>
-  <a href="YOUR_NPTEL_CREDENTIAL_URL"><img src="https://img.shields.io/badge/NPTEL-YOUR_NPTEL_CERTIFICATION-4F46E5?style=for-the-badge&logo=academia&logoColor=white&labelColor=1E1B4B" alt="NPTEL certification"/></a>
-</p>
-
-<h3>Cisco</h3>
-
-<p>
-  <a href="YOUR_CISCO_CREDENTIAL_URL"><img src="https://img.shields.io/badge/Cisco-YOUR_CISCO_CERTIFICATION-8B5CF6?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1E1B4B" alt="Cisco certification"/></a>
-</p>
 
 </div>
 
