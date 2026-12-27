@@ -75,7 +75,7 @@ I also build websites for clients, from a live WooCommerce store to a Next.js an
 <h3>Backend &amp; databases</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,flask,supabase,postgres,sqlite,mysql,mongodb,firebase,wordpress&theme=dark" alt="Backend and databases"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,fastapi,flask,supabase,postgres,sqlite,mysql,mongodb,firebase,wordpress&theme=dark" alt="Backend and databases"/>
 </p>
 
 <h3>Cloud, DevOps &amp; tooling</h3>
@@ -256,10 +256,11 @@ A multi-user desktop app for tracking income and expenses, setting monthly budge
 
 | Dimension | Details |
 |:--|:--|
-| **Stack** | Java 17 · Swing · Maven · SQLite / JDBC · JFreeChart |
+| **Stack** | Java 17 · Swing · Maven · SQLite / JDBC · JFreeChart · JUnit |
 | **Scale** | Multi-user accounts. Each user's transactions, budgets, reports, and exports stay isolated. |
 | **Performance** | Local SQLite storage with no network calls. Dashboard totals and six-month trends compute on demand. |
 | **Security** | PBKDF2WithHmacSHA256 hashing with a random salt per user. Every query is scoped to the signed-in user. |
+| **Correctness** | Money is stored as exact decimals, so rounding cannot trigger a false budget warning. 14 JUnit tests run in GitHub Actions. |
 | **Impact** | Passed 31 of 31 functional smoke checks and 10 of 10 UI checks. I built the GUI, domain model, dashboard, reports, integration, and tests in a team of three. |
 | **Repository** | [![TakaTrail](https://img.shields.io/badge/GitHub-TakaTrail-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/TakaTrail) |
 
