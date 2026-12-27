@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,45:2E1065,80:4C1D95,100:4F46E5&height=230&section=header&text=Shibli%20Rahman%20Moon&fontSize=54&fontColor=EDE9FE&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=56" width="100%" alt="Shibli Rahman Moon"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,45:2E1065,80:4C1D95,100:4F46E5&height=230&section=header&text=Shibli%20Rahman%20Moon&fontSize=54&fontColor=EDE9FE&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=56" width="100%" alt="Shibli Rahman Moon"/>
 </p>
 
 <p>
@@ -40,16 +40,15 @@ I'm Shibli Rahman Moon (moon-drakon), a software engineering student. I build de
 I also build websites for clients, from a live WooCommerce store to a Next.js and Supabase platform. My coursework includes two Java finance apps and an emergency blood-request system in C. Next, I'm going deeper into **AI / ML**.
 
 - **Software engineering:** layered architecture (UI → Service → Model → Repository), OOP design, CI builds
-- **AI / ML:** Python, scikit-learn, and PyTorch; speech input; LLM apps with retrieval
 - **Full-stack:** React and Next.js frontends, Node.js and FastAPI services, SQL and NoSQL databases
 - **Security:** PBKDF2 and BCrypt password hashing, OTP verification, role-based access, audit logs
 - **Product:** scope from user needs, document decisions, verify before release
+- **Learning:** machine learning with Python, scikit-learn, and PyTorch, and LLM apps with retrieval
 
 **Open to**
 
 <p>
   <img src="https://img.shields.io/badge/Software%20Engineering%20Internships-7C3AED?style=flat-square&labelColor=0D1117" alt="Software engineering internships"/>
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering%20Roles-6366F1?style=flat-square&labelColor=0D1117" alt="AI / ML engineering roles"/>
   <img src="https://img.shields.io/badge/Full--Stack%20Product%20Teams-4F46E5?style=flat-square&labelColor=0D1117" alt="Full-stack product teams"/>
   <img src="https://img.shields.io/badge/Open--Source%20Collaboration-8B5CF6?style=flat-square&labelColor=0D1117" alt="Open-source collaboration"/>
 </p>
@@ -83,24 +82,6 @@ I also build websites for clients, from a live WooCommerce store to a Next.js an
 <p>
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github,linux,maven,vercel,postman,vscode,idea&theme=dark" alt="Cloud, DevOps, and tooling"/>
 </p>
-
-</div>
-
----
-
-<h2 align="center">AI / ML expertise</h2>
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:--|:--:|:--|
-| **Machine learning** | ![Intermediate](https://img.shields.io/badge/Intermediate-6366F1?style=flat-square) | Supervised and unsupervised learning, feature engineering, and model evaluation with scikit-learn, NumPy, and Pandas |
-| **Deep learning** | ![Developing](https://img.shields.io/badge/Developing-818CF8?style=flat-square) | Neural networks, CNNs, training loops, and regularization with PyTorch and TensorFlow |
-| **NLP & LLM apps** | ![Developing](https://img.shields.io/badge/Developing-818CF8?style=flat-square) | Tokenization, embeddings, prompt design, and retrieval-augmented generation (RAG) |
-| **Speech & voice input** | ![Applied](https://img.shields.io/badge/Applied-7C3AED?style=flat-square) | Offline speech provider and natural-language quick entry, shipped in Wealthora |
-| **Computer vision** | ![Exploring](https://img.shields.io/badge/Exploring-A5B4FC?style=flat-square) | Image preprocessing and classification with OpenCV and PyTorch |
-| **Data analysis & charts** | ![Intermediate](https://img.shields.io/badge/Intermediate-6366F1?style=flat-square) | Pandas and Matplotlib analysis; JFreeChart and Java2D report dashboards |
-| **MLOps & deployment** | ![Exploring](https://img.shields.io/badge/Exploring-A5B4FC?style=flat-square) | Model serving with FastAPI, Docker containers, and CI with GitHub Actions |
 
 </div>
 
@@ -370,7 +351,7 @@ I build and document software in public. I focus on clean code, security, and re
 - Maintain public repositories with architecture, security, and verification docs
 - Run builds and checks with GitHub Actions
 - Built Mooky Universe, a real-time web app on React, Pusher, and Neon Postgres
-- Build AI / ML and full-stack prototypes in Python, React, and Node.js
+- Build full-stack prototypes in React and Node.js
 - Scope from user needs, test with real use, and ship with clear docs
 
 <p>
@@ -530,7 +511,6 @@ exploring:
 
 open_to:
   - Software engineering internships
-  - AI / ML engineering roles
   - Open-source collaboration
 ```
 
