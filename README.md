@@ -204,7 +204,7 @@ A site that folds a year of GitHub contributions into an interactive 3D skyline.
 | **Live site** | [![Contribution Skyline](https://img.shields.io/badge/Live-Contribution%20Skyline-4F46E5?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0D1117)](https://moon-drakon.github.io/contribution-skyline/) |
 | **Repository** | [![Contribution Skyline](https://img.shields.io/badge/GitHub-Contribution%20Skyline-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/moon-drakon/contribution-skyline) |
 
-The skyline is drawn on a 2D canvas with its own 3D projection, without a 3D library.
+The 3D chart is based on the open-source [Contribution Skyline](https://21st.dev/@kedhareswer/components/contribution-skyline) component by kedhareswer. This site adds the GitHub data, a year picker, and daily deploys.
 
 </details>
 
